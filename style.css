@@ -1,0 +1,486 @@
+body {
+  overflow-x: hidden;
+  /* padding-left: 10px;
+  padding-right: 10px; */
+}
+
+.nav-link{
+    gap: 50px;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.nav-item{
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.Hero {
+        background-image: url(img/hero.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+        display: flex;     
+        justify-content: center;    
+        align-items: center; 
+}
+@media (max-width: 767px) {
+  .Hero {
+    background-image: url('img/hero.jpg');
+    height: 60vh;
+  }
+}
+
+
+/* Keep card design as-is */
+  .why-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+
+  /* Resize Swiper arrows */
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 30px;
+    height: 30px;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 20px; /* smaller arrow icons */
+  }
+
+  .why-card {
+  margin: 0 auto;
+  max-width: 250px;
+  
+}
+
+
+.why-section {
+  background: #f3f3f3;
+  align-items: center;
+}
+
+.why-wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.why-heading{
+  font-size: 24px;
+  color: #661043;
+  font-weight: 400px;
+}
+
+.why-title {
+  color: #661043;
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.why-text {
+  color: rgba(54, 57, 58, 1);
+  line-height: 1.5;
+  font-size: 14px;
+  font-weight: 400px;
+  font-size: 18px;
+}
+
+.why-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  width: 270px;
+  height: 215px;       
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    padding-left: 22px;
+  padding-bottom: 10px;
+}
+@media (max-width: 767px) {
+  .why-card {
+    width: 300px;
+    height: 200px;
+  }
+}
+.section-title {
+  font-weight: 700;
+  color: #661043;
+}
+
+.how-wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.how-card {
+  border: 1px solid #e5e5e5;
+  width: 269px;
+  height: 276px;
+  border-radius: 10px;
+  padding: 30px 10px;
+  padding-bottom: 20%;
+  background: #fff;
+  height: 100%;
+}
+
+.how-card h6 {
+  color: #661043;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.how-card p {
+  font-size: 18px;
+  color:#661043;
+  margin: 0;
+}
+
+.how-card {
+  margin: 0 auto;
+  max-width: 250px;
+}
+
+.how-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 rgba(0,0,0,0); /* start flat */
+  cursor: pointer;
+}
+
+.how-card:hover {
+  background: #f4f4f4;       
+  transform: translateY(-6px); 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.smile-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  background: #661043;
+}
+
+.smile-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.35s ease, transform 0.4s ease;
+}
+
+/* Text container */
+.smile-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* text-align: center; */
+  padding: 20px;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+/* Hover */
+.smile-card:hover {
+  /* transform: translateY(-8px); */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.smile-card:hover img {
+  opacity: 0;      
+  transform: scale(1.05);
+}
+
+.smile-card:hover .smile-overlay {
+  opacity: 1;       
+}
+
+
+.card-img-top{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+    width: 420px;
+    height: 300px;
+}
+
+
+.icon {
+  width: 50px;
+}
+
+.start-link {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+ .swiper-button-next,
+  .swiper-button-prev {
+    width: 30px;
+    height: 30px;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 20px;
+  }
+
+.icon-wrap {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.why-card h6 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+
+.Partner{
+    background-image: url(img/CTA.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 100%;
+    height: 400px;
+    background-color: rgb(102, 16, 67, 1);
+    display: flex;     
+    justify-content: center;    
+    align-items: center; 
+}
+.hed{
+    size: 52px;
+}
+
+.partner-section {
+background-image: url(img/CTA.png);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;  padding: 70px 0;
+display: flex;     
+height: 400px;
+justify-content: center;    
+align-items: center; 
+}
+
+.partner-box {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.partner-title {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.partner-text {
+  color: #f3f3f3;
+  line-height: 1.7;
+}
+
+.partner-btn {
+  background: #fff;
+  color: #661043;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+
+.same-size-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px; 
+  display: block;
+}
+
+.faq-section {
+  background: #fff;
+}
+
+.faq-title {
+  color: #661043;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.faq-wrapper {
+  max-width: 750px;
+}
+
+.faq-item {
+  border: none;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 0;
+}
+
+.faq-question {
+  background: transparent;
+  box-shadow: none;
+  font-weight: 600;
+  padding: 20px 0;
+  font-size: 16px;
+  color: #000;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #000;
+  background: transparent;
+  box-shadow: none;
+}
+
+.accordion-button::after {
+  background-image: none;
+  font-size: 20px;
+  transform: rotate(0deg);
+  transition: 0.3s ease;
+}
+
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 0 20px 0;
+  color: #000000;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+
+.login{
+    background-image: url(img/Group\ 372.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 637px;
+    width: 100%;
+}
+
+.footer-links a {
+    color: black;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: black;
+    text-decoration: none;
+}
+
+/* Gilroy Bold — Headings */
+@font-face {
+    font-family: 'Gilroy';
+    src: url('fonts/Gilroy-Bold.woff2') format('woff2'),
+         url('fonts/Gilroy-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Averta Regular — Paragraphs */
+@font-face {
+    font-family: 'Averta';
+    src: url('fonts/AvertaStd-Regular.woff2') format('woff2'),
+         url('fonts/AvertaStd-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Map wrapper */
+.map-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Map iframe */
+.map-frame {
+  width: 100%;
+  height: 500px;
+  border: 0;
+}
+
+/* Top bar above map */
+.map-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0; /* no background padding needed */
+}
+
+/* Left text */
+.map-text h5 {
+  margin: 0;
+  color: #661043;
+  font-weight: 600;
+}
+
+.map-text p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Right controls */
+.map-filters {
+  display: flex;
+  gap: 10px;
+}
+
+.map-filters .form-select,
+.map-filters .form-control {
+  width: 200px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .map-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .map-filters {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .map-filters .form-select,
+  .map-filters .form-control {
+    width: 100%;
+  }
+}
+
+
+/* Apply fonts */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Gilroy', sans-serif;
+    font-weight: bold;
+    /* font-weight: 400; */
+}
+
+p, li, a, span {
+    font-family: 'Averta', sans-serif;
+    font-weight: normal;
+}
+
+
